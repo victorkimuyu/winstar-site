@@ -29,7 +29,7 @@
 .company-facts dd { color:var(--sky);font-size:clamp(38px,4.8vw,66px);line-height:1.1;margin:0 0 6px;font-variant-numeric:lining-nums }
 @media(max-width:720px) { .company-facts dl { grid-template-columns:1fr 1fr } }
 .company-detail { align-items:center }
-.company-detail img { display:block;width:100%;aspect-ratio:1.12;object-fit:cover;clip-path:polygon(0 0,100% 0,100% calc(100% - 36px),calc(100% - 36px) 100%,0 100%) }
+.company-detail img { display:block;width:100%;aspect-ratio:1.12;object-fit:cover;object-position:42% center;clip-path:polygon(0 0,100% 0,100% calc(100% - 36px),calc(100% - 36px) 100%,0 100%) }
 .company-detail dl { margin:25px 0 0 }
 .company-detail dt { font-weight:600;font-size:18px;border-top:1px solid #bcccd4;padding-top:14px;margin-bottom:5px }
 .company-link { display:inline-flex;gap:15px;align-items:center;padding:12px 18px;background:var(--red);color:white;text-decoration:none;font-weight:600 }
